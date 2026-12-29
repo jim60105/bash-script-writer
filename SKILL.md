@@ -29,10 +29,18 @@ metadata:
 
 ## Write or edit a script
 
-Follow the project's header and license conventions. For new scripts in Jim Chen's GPL-3.0-or-later projects, use this header after the shebang, followed by a brief description and usage. Do not replace existing attribution or assign a license to an unrelated project.
+### Script headers
+
+Follow the target project's license and header conventions. Preserve existing attribution. For a new Bash or Zsh script that needs an author credit, fill in the header when writing the script:
+
+1. Use the name and email the user specifies. For missing fields, run `git config --get user.name` for `{AUTHOR_NAME}` and `git config --get user.email` for `{AUTHOR_EMAIL}` in the target project directory.
+2. If Git is unavailable or a value is missing, blank, or ambiguous, ask the user for the unresolved fields. Never guess an identity.
+3. Replace `{YEAR}` with the current year. Write the resolved values directly into the header. Do not leave placeholders or add Git lookups to the generated script.
+
+Use the following template only for projects licensed under GPL-3.0-or-later. Place it after the shebang and follow it with a brief description and usage instructions.
 
 ```bash
-# Copyright (C) 2026 Jim Chen <Jim@ChenJ.im>, licensed under GPL-3.0-or-later
+# Copyright (C) {YEAR} {AUTHOR_NAME} <{AUTHOR_EMAIL}>, licensed under GPL-3.0-or-later
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
